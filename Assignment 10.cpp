@@ -19,7 +19,7 @@ int main()
 {
   cout<<"\n\tHere comparing greater values"<<endl;
   larger(88 , 22);
-  larger(9.1 , 1.9);
-  larger('s' , 'b');
+  larger(150.0 ,50.99);
+  larger('a' , 's');
   return 0;
 }
